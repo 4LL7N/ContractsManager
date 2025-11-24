@@ -1,0 +1,123 @@
+2025-11-23 03:36:42.170 +04:00 [INF] User profile is available. Using 'C:\Users\nika3\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 03:36:42.356 +04:00 [INF] Now listening on: http://localhost:5026
+2025-11-23 03:36:43.663 +04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/ - null null
+2025-11-23 03:36:43.727 +04:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5026
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 OPR/123.0.0.0 (Edition std-2)
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Cookie: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2025-11-23 03:36:43.952 +04:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContractsManager.UI)'
+2025-11-23 03:36:43.991 +04:00 [INF] Route matched with {action = "Index", controller = "Persons", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContractsManager.UI).
+2025-11-23 03:36:44.018 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync before method
+2025-11-23 03:36:44.021 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync before method
+2025-11-23 03:36:44.023 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync before method
+2025-11-23 03:36:44.026 +04:00 [INF] PersonsListActionFilter.OnActionExecuting method
+2025-11-23 03:36:44.030 +04:00 [INF] Index action method of PersonController
+2025-11-23 03:36:44.036 +04:00 [INF] GetFilteredPersons of PersonsService
+2025-11-23 03:36:45.598 +04:00 [INF] Executed DbCommand (33ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReciveNewsLetters], [p].[TaxIdentificationNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2025-11-23 03:36:45.768 +04:00 [INF] Time for filtered Persons from database completed in 1729.2 ms
+2025-11-23 03:36:45.788 +04:00 [INF] GetSortedPersons of PersonsService
+2025-11-23 03:36:45.806 +04:00 [INF] PersonsListActionFilter.OnActionExecuted method
+2025-11-23 03:36:45.904 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync after method
+2025-11-23 03:36:45.911 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync after method
+2025-11-23 03:36:45.914 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync after method
+2025-11-23 03:36:45.922 +04:00 [INF] PersonsListResultFilters.OnResultExecutionAsync before
+2025-11-23 03:36:45.939 +04:00 [INF] Executing ViewResult, running view ~/Views/Persons/Index.cshtml.
+2025-11-23 03:36:46.330 +04:00 [INF] Executed ViewResult - view ~/Views/Persons/Index.cshtml executed in 395.7396ms.
+2025-11-23 03:36:46.335 +04:00 [INF] PersonsListResultFilters.OnResultExecutionAsync after
+2025-11-23 03:36:46.341 +04:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContractsManager.UI) in 2343.6564ms
+2025-11-23 03:36:46.346 +04:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContractsManager.UI)'
+2025-11-23 03:36:46.364 +04:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Sat, 22 Nov 2025 23:36:45 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+key-from-Controller: [Redacted]
+X-Custom-Key: [Redacted]
+My-Key-Global: [Redacted]
+Last-modified-header1: [Redacted]
+2025-11-23 03:36:46.380 +04:00 [INF] HTTP GET / responded 200 in 2653.0927 ms
+2025-11-23 03:36:46.413 +04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/ - 200 null text/html; charset=utf-8 2762.5042ms
+2025-11-23 03:36:46.446 +04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 03:36:46.446 +04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/_vs/browserLink - null null
+2025-11-23 03:36:46.452 +04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 7.2111ms
+2025-11-23 03:36:46.488 +04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/_vs/browserLink - 200 null text/javascript; charset=UTF-8 43.0523ms
+2025-11-23 03:36:53.137 +04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/Account/Register - null null
+2025-11-23 03:36:53.150 +04:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Register
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5026
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 OPR/123.0.0.0 (Edition std-2)
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Cookie: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2025-11-23 03:36:53.164 +04:00 [INF] Authorization failed. These requirements were not met:
+Handler assertion should evaluate to true.
+2025-11-23 03:36:53.171 +04:00 [INF] AuthenticationScheme: Identity.Application was forbidden.
+2025-11-23 03:36:53.174 +04:00 [INF] Response:
+StatusCode: 302
+Location: http://localhost:5026/Account/AccessDenied?ReturnUrl=%2FAccount%2FRegister
+2025-11-23 03:36:53.175 +04:00 [INF] HTTP GET /Account/Register responded 302 in 26.1042 ms
+2025-11-23 03:36:53.179 +04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/Account/Register - 302 null null 41.8925ms
+2025-11-23 03:36:53.185 +04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/Account/AccessDenied?ReturnUrl=%2FAccount%2FRegister - null null
+2025-11-23 03:36:53.191 +04:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/AccessDenied
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5026
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 OPR/123.0.0.0 (Edition std-2)
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Cookie: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+2025-11-23 03:36:53.211 +04:00 [INF] Response:
+StatusCode: 404
+2025-11-23 03:36:53.216 +04:00 [INF] HTTP GET /Account/AccessDenied responded 404 in 24.9269 ms
+2025-11-23 03:36:53.223 +04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/Account/AccessDenied?ReturnUrl=%2FAccount%2FRegister - 404 null null 38.1868ms
+2025-11-23 03:36:53.231 +04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5026/Account/AccessDenied, Response status code: 404
+2025-11-23 03:36:59.324 +04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5026/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 03:36:59.332 +04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5026/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 8.0917ms

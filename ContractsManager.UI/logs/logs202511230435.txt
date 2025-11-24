@@ -1,0 +1,460 @@
+2025-11-23 04:35:00.323 +04:00 [INF] Executed DbCommand (50ms) [Parameters=[@__p_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PersonName], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[Id] = @__p_0
+2025-11-23 04:35:00.579 +04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__user_Id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[Id], [a].[ClaimType], [a].[ClaimValue], [a].[UserId]
+FROM [AspNetUserClaims] AS [a]
+WHERE [a].[UserId] = @__user_Id_0
+2025-11-23 04:35:00.626 +04:00 [INF] Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2025-11-23 04:35:00.665 +04:00 [INF] Executed DbCommand (6ms) [Parameters=[@__normalizedName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedName_0
+2025-11-23 04:35:00.713 +04:00 [INF] Executed DbCommand (2ms) [Parameters=[@__role_Id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[ClaimType], [a].[ClaimValue]
+FROM [AspNetRoleClaims] AS [a]
+WHERE [a].[RoleId] = @__role_Id_0
+2025-11-23 04:35:00.731 +04:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContractsManager.UI)'
+2025-11-23 04:35:00.814 +04:00 [INF] Route matched with {action = "Index", controller = "Persons", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContractsManager.UI).
+2025-11-23 04:35:00.861 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync before method
+2025-11-23 04:35:00.865 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync before method
+2025-11-23 04:35:00.868 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync before method
+2025-11-23 04:35:00.871 +04:00 [INF] PersonsListActionFilter.OnActionExecuting method
+2025-11-23 04:35:00.875 +04:00 [INF] Index action method of PersonController
+2025-11-23 04:35:00.883 +04:00 [INF] GetFilteredPersons of PersonsService
+2025-11-23 04:35:00.943 +04:00 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReciveNewsLetters], [p].[TaxIdentificationNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2025-11-23 04:35:01.034 +04:00 [INF] Time for filtered Persons from database completed in 147.7 ms
+2025-11-23 04:35:01.062 +04:00 [INF] GetSortedPersons of PersonsService
+2025-11-23 04:35:01.090 +04:00 [INF] PersonsListActionFilter.OnActionExecuted method
+2025-11-23 04:35:01.146 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync after method
+2025-11-23 04:35:01.147 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync after method
+2025-11-23 04:35:01.150 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync after method
+2025-11-23 04:35:01.154 +04:00 [INF] PersonsListResultFilters.OnResultExecutionAsync before
+2025-11-23 04:35:01.167 +04:00 [INF] Executing ViewResult, running view ~/Views/Persons/Index.cshtml.
+2025-11-23 04:35:01.509 +04:00 [INF] Executed ViewResult - view ~/Views/Persons/Index.cshtml executed in 345.3436ms.
+2025-11-23 04:35:01.514 +04:00 [INF] PersonsListResultFilters.OnResultExecutionAsync after
+2025-11-23 04:35:01.519 +04:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContractsManager.UI) in 694.9609ms
+2025-11-23 04:35:01.522 +04:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContractsManager.UI)'
+2025-11-23 04:35:01.526 +04:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Sun, 23 Nov 2025 00:35:01 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+key-from-Controller: [Redacted]
+X-Custom-Key: [Redacted]
+My-Key-Global: [Redacted]
+Last-modified-header1: [Redacted]
+2025-11-23 04:35:01.531 +04:00 [INF] HTTP GET / responded 200 in 2940.0411 ms
+2025-11-23 04:35:01.547 +04:00 [INF] Request starting HTTP/2 GET https://localhost:5026/Stylesheet.css - null null
+2025-11-23 04:35:01.547 +04:00 [INF] Request starting HTTP/2 GET https://localhost:5026/_vs/browserLink - null null
+2025-11-23 04:35:01.547 +04:00 [INF] Request starting HTTP/2 GET https://localhost:5026/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 04:35:01.549 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/ - 200 null text/html; charset=utf-8 3015.0263ms
+2025-11-23 04:35:01.554 +04:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /Stylesheet.css
+Accept: text/css,*/*;q=0.1
+Host: localhost:5026
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 OPR/123.0.0.0 (Edition std-2)
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Cookie: [Redacted]
+Referer: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-fetch-site: [Redacted]
+sec-fetch-mode: [Redacted]
+sec-fetch-dest: [Redacted]
+priority: [Redacted]
+2025-11-23 04:35:01.588 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 39.5668ms
+2025-11-23 04:35:01.623 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/_vs/browserLink - 200 null text/javascript; charset=UTF-8 75.9764ms
+2025-11-23 04:35:01.625 +04:00 [INF] Sending file. Request path: '/Stylesheet.css'. Physical path: 'C:\Users\nika3\OneDrive\Desktop\challenges\c#\learning\asp.net_start\ContractsManagerSolution\ContractsManager.UI\wwwroot\StyleSheet.css'
+2025-11-23 04:35:01.630 +04:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/css
+Date: Sun, 23 Nov 2025 00:35:01 GMT
+Server: Kestrel
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Sat, 12 Jul 2025 03:16:48 GMT
+Content-Length: 10279
+2025-11-23 04:35:01.631 +04:00 [INF] HTTP GET /Stylesheet.css responded 200 in 79.1262 ms
+2025-11-23 04:35:01.634 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/Stylesheet.css - 200 10279 text/css 87.3218ms
+2025-11-23 04:35:02.125 +04:00 [INF] Request starting HTTP/2 GET https://localhost:5026/favicon.ico - null null
+2025-11-23 04:35:02.134 +04:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /favicon.ico
+Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+Host: localhost:5026
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 OPR/123.0.0.0 (Edition std-2)
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Cookie: [Redacted]
+Referer: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-fetch-site: [Redacted]
+sec-fetch-mode: [Redacted]
+sec-fetch-dest: [Redacted]
+priority: [Redacted]
+2025-11-23 04:35:02.213 +04:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'C:\Users\nika3\OneDrive\Desktop\challenges\c#\learning\asp.net_start\ContractsManagerSolution\ContractsManager.UI\wwwroot\favicon.ico'
+2025-11-23 04:35:02.219 +04:00 [INF] Response:
+StatusCode: 200
+Content-Type: image/x-icon
+Date: Sun, 23 Nov 2025 00:35:01 GMT
+Server: Kestrel
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Thu, 20 Nov 2025 18:15:55 GMT
+Content-Length: 5430
+2025-11-23 04:35:02.222 +04:00 [INF] HTTP GET /favicon.ico responded 200 in 87.9484 ms
+2025-11-23 04:35:02.225 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/favicon.ico - 200 5430 image/x-icon 100.1474ms
+2025-11-23 04:35:21.924 +04:00 [INF] Request starting HTTP/2 GET https://localhost:5026/Account/Logout - null null
+2025-11-23 04:35:21.940 +04:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /Account/Logout
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Host: localhost:5026
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 OPR/123.0.0.0 (Edition std-2)
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Cookie: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-fetch-site: [Redacted]
+sec-fetch-mode: [Redacted]
+sec-fetch-user: [Redacted]
+sec-fetch-dest: [Redacted]
+priority: [Redacted]
+2025-11-23 04:35:21.947 +04:00 [INF] Executing endpoint 'ContractsManager.UI.Controllers.AccountController.Logout (ContractsManager.UI)'
+2025-11-23 04:35:21.959 +04:00 [INF] Route matched with {action = "Logout", controller = "Account", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout() on controller ContractsManager.UI.Controllers.AccountController (ContractsManager.UI).
+2025-11-23 04:35:21.967 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync before method
+2025-11-23 04:35:22.004 +04:00 [INF] AuthenticationScheme: Identity.Application signed out.
+2025-11-23 04:35:22.015 +04:00 [INF] AuthenticationScheme: Identity.External signed out.
+2025-11-23 04:35:22.027 +04:00 [INF] AuthenticationScheme: Identity.TwoFactorUserId signed out.
+2025-11-23 04:35:22.039 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync after method
+2025-11-23 04:35:22.052 +04:00 [INF] Executing RedirectResult, redirecting to /Persons/Index.
+2025-11-23 04:35:22.059 +04:00 [INF] Executed action ContractsManager.UI.Controllers.AccountController.Logout (ContractsManager.UI) in 93.7087ms
+2025-11-23 04:35:22.070 +04:00 [INF] Executed endpoint 'ContractsManager.UI.Controllers.AccountController.Logout (ContractsManager.UI)'
+2025-11-23 04:35:22.075 +04:00 [INF] Response:
+StatusCode: 302
+Cache-Control: [Redacted]
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Location: /Persons/Index
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+My-Key-Global: [Redacted]
+2025-11-23 04:35:22.077 +04:00 [INF] HTTP GET /Account/Logout responded 302 in 137.2240 ms
+2025-11-23 04:35:22.083 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/Account/Logout - 302 null null 158.9701ms
+2025-11-23 04:35:22.091 +04:00 [INF] Request starting HTTP/2 GET https://localhost:5026/Persons/Index - null null
+2025-11-23 04:35:22.100 +04:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /Persons/Index
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Host: localhost:5026
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 OPR/123.0.0.0 (Edition std-2)
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Cookie: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-fetch-site: [Redacted]
+sec-fetch-mode: [Redacted]
+sec-fetch-user: [Redacted]
+sec-fetch-dest: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+priority: [Redacted]
+2025-11-23 04:35:22.105 +04:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-11-23 04:35:22.112 +04:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-11-23 04:35:22.113 +04:00 [INF] Response:
+StatusCode: 302
+Location: https://localhost:5026/Account/Login?ReturnUrl=%2FPersons%2FIndex
+2025-11-23 04:35:22.115 +04:00 [INF] HTTP GET /Persons/Index responded 302 in 15.1794 ms
+2025-11-23 04:35:22.120 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/Persons/Index - 302 null null 29.8904ms
+2025-11-23 04:35:22.124 +04:00 [INF] Request starting HTTP/2 GET https://localhost:5026/Account/Login?ReturnUrl=%2FPersons%2FIndex - null null
+2025-11-23 04:35:22.135 +04:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /Account/Login
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Host: localhost:5026
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 OPR/123.0.0.0 (Edition std-2)
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Cookie: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-fetch-site: [Redacted]
+sec-fetch-mode: [Redacted]
+sec-fetch-user: [Redacted]
+sec-fetch-dest: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+priority: [Redacted]
+2025-11-23 04:35:22.138 +04:00 [INF] Executing endpoint 'ContractsManager.UI.Controllers.AccountController.Login (ContractsManager.UI)'
+2025-11-23 04:35:22.143 +04:00 [INF] Route matched with {action = "Login", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContractsManager.UI.Controllers.AccountController (ContractsManager.UI).
+2025-11-23 04:35:22.148 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync before method
+2025-11-23 04:35:22.154 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync after method
+2025-11-23 04:35:22.160 +04:00 [INF] Executing ViewResult, running view Login.
+2025-11-23 04:35:22.367 +04:00 [INF] Executed ViewResult - view Login executed in 209.8345ms.
+2025-11-23 04:35:22.385 +04:00 [INF] Executed action ContractsManager.UI.Controllers.AccountController.Login (ContractsManager.UI) in 237.4404ms
+2025-11-23 04:35:22.394 +04:00 [INF] Executed endpoint 'ContractsManager.UI.Controllers.AccountController.Login (ContractsManager.UI)'
+2025-11-23 04:35:22.404 +04:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Sun, 23 Nov 2025 00:35:21 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+My-Key-Global: [Redacted]
+2025-11-23 04:35:22.409 +04:00 [INF] HTTP GET /Account/Login responded 200 in 274.7042 ms
+2025-11-23 04:35:22.417 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/Account/Login?ReturnUrl=%2FPersons%2FIndex - 200 null text/html; charset=utf-8 292.3291ms
+2025-11-23 04:35:22.444 +04:00 [INF] Request starting HTTP/2 GET https://localhost:5026/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 04:35:22.444 +04:00 [INF] Request starting HTTP/2 GET https://localhost:5026/_vs/browserLink - null null
+2025-11-23 04:35:22.451 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 7.6962ms
+2025-11-23 04:35:22.465 +04:00 [INF] Request starting HTTP/2 GET https://localhost:5026/jquery.validate.unobtrusive.min.js - null null
+2025-11-23 04:35:22.470 +04:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /jquery.validate.unobtrusive.min.js
+Accept: */*
+Host: localhost:5026
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 OPR/123.0.0.0 (Edition std-2)
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Cookie: [Redacted]
+Referer: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-fetch-site: [Redacted]
+sec-fetch-mode: [Redacted]
+sec-fetch-dest: [Redacted]
+priority: [Redacted]
+2025-11-23 04:35:22.473 +04:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-11-23 04:35:22.477 +04:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-11-23 04:35:22.480 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/_vs/browserLink - 200 null text/javascript; charset=UTF-8 35.534ms
+2025-11-23 04:35:22.480 +04:00 [INF] Response:
+StatusCode: 302
+Location: https://localhost:5026/Account/Login?ReturnUrl=%2Fjquery.validate.unobtrusive.min.js
+2025-11-23 04:35:22.486 +04:00 [INF] HTTP GET /jquery.validate.unobtrusive.min.js responded 302 in 16.0924 ms
+2025-11-23 04:35:22.489 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/jquery.validate.unobtrusive.min.js - 302 0 null 23.7909ms
+2025-11-23 04:35:22.492 +04:00 [INF] Request starting HTTP/2 GET https://localhost:5026/Account/Login?ReturnUrl=%2Fjquery.validate.unobtrusive.min.js - null null
+2025-11-23 04:35:22.498 +04:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /Account/Login
+Accept: */*
+Host: localhost:5026
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 OPR/123.0.0.0 (Edition std-2)
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Cookie: [Redacted]
+Referer: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-fetch-site: [Redacted]
+sec-fetch-mode: [Redacted]
+sec-fetch-dest: [Redacted]
+priority: [Redacted]
+2025-11-23 04:35:22.500 +04:00 [INF] Executing endpoint 'ContractsManager.UI.Controllers.AccountController.Login (ContractsManager.UI)'
+2025-11-23 04:35:22.502 +04:00 [INF] Route matched with {action = "Login", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContractsManager.UI.Controllers.AccountController (ContractsManager.UI).
+2025-11-23 04:35:22.506 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync before method
+2025-11-23 04:35:22.508 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync after method
+2025-11-23 04:35:22.510 +04:00 [INF] Executing ViewResult, running view Login.
+2025-11-23 04:35:22.519 +04:00 [INF] Executed ViewResult - view Login executed in 8.4386ms.
+2025-11-23 04:35:22.524 +04:00 [INF] Executed action ContractsManager.UI.Controllers.AccountController.Login (ContractsManager.UI) in 17.9561ms
+2025-11-23 04:35:22.526 +04:00 [INF] Executed endpoint 'ContractsManager.UI.Controllers.AccountController.Login (ContractsManager.UI)'
+2025-11-23 04:35:22.528 +04:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Sun, 23 Nov 2025 00:35:21 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+My-Key-Global: [Redacted]
+2025-11-23 04:35:22.530 +04:00 [INF] HTTP GET /Account/Login responded 200 in 32.2935 ms
+2025-11-23 04:35:22.533 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/Account/Login?ReturnUrl=%2Fjquery.validate.unobtrusive.min.js - 200 null text/html; charset=utf-8 41.4966ms
+2025-11-23 04:35:23.860 +04:00 [INF] Request starting HTTP/2 GET https://localhost:5026/Account/Register - null null
+2025-11-23 04:35:23.869 +04:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /Account/Register
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Host: localhost:5026
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 OPR/123.0.0.0 (Edition std-2)
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Cookie: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-fetch-site: [Redacted]
+sec-fetch-mode: [Redacted]
+sec-fetch-user: [Redacted]
+sec-fetch-dest: [Redacted]
+priority: [Redacted]
+2025-11-23 04:35:23.872 +04:00 [INF] Executing endpoint 'ContractsManager.UI.Controllers.AccountController.Register (ContractsManager.UI)'
+2025-11-23 04:35:23.875 +04:00 [INF] Route matched with {action = "Register", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller ContractsManager.UI.Controllers.AccountController (ContractsManager.UI).
+2025-11-23 04:35:23.879 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync before method
+2025-11-23 04:35:23.881 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync after method
+2025-11-23 04:35:23.885 +04:00 [INF] Executing ViewResult, running view Register.
+2025-11-23 04:35:23.947 +04:00 [INF] Executed ViewResult - view Register executed in 62.9206ms.
+2025-11-23 04:35:23.952 +04:00 [INF] Executed action ContractsManager.UI.Controllers.AccountController.Register (ContractsManager.UI) in 72.8829ms
+2025-11-23 04:35:23.958 +04:00 [INF] Executed endpoint 'ContractsManager.UI.Controllers.AccountController.Register (ContractsManager.UI)'
+2025-11-23 04:35:23.964 +04:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Sun, 23 Nov 2025 00:35:23 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+My-Key-Global: [Redacted]
+2025-11-23 04:35:23.968 +04:00 [INF] HTTP GET /Account/Register responded 200 in 99.1157 ms
+2025-11-23 04:35:23.976 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/Account/Register - 200 null text/html; charset=utf-8 116.43ms
+2025-11-23 04:35:23.988 +04:00 [INF] Request starting HTTP/2 GET https://localhost:5026/_vs/browserLink - null null
+2025-11-23 04:35:23.994 +04:00 [INF] Request starting HTTP/2 GET https://localhost:5026/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-23 04:35:23.998 +04:00 [INF] Request starting HTTP/2 GET https://localhost:5026/jquery.validate.unobtrusive.min.js - null null
+2025-11-23 04:35:24.012 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/_framework/aspnetcore-browser-refresh.js - 200 16523 application/javascript; charset=utf-8 19.6454ms
+2025-11-23 04:35:24.022 +04:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /jquery.validate.unobtrusive.min.js
+Accept: */*
+Host: localhost:5026
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 OPR/123.0.0.0 (Edition std-2)
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Cookie: [Redacted]
+Referer: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-fetch-site: [Redacted]
+sec-fetch-mode: [Redacted]
+sec-fetch-dest: [Redacted]
+priority: [Redacted]
+2025-11-23 04:35:24.030 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/_vs/browserLink - 200 null text/javascript; charset=UTF-8 41.4884ms
+2025-11-23 04:35:24.037 +04:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-11-23 04:35:24.045 +04:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-11-23 04:35:24.048 +04:00 [INF] Response:
+StatusCode: 302
+Location: https://localhost:5026/Account/Login?ReturnUrl=%2Fjquery.validate.unobtrusive.min.js
+2025-11-23 04:35:24.049 +04:00 [INF] HTTP GET /jquery.validate.unobtrusive.min.js responded 302 in 28.3243 ms
+2025-11-23 04:35:24.054 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/jquery.validate.unobtrusive.min.js - 302 0 null 56.2874ms
+2025-11-23 04:35:24.056 +04:00 [INF] Request starting HTTP/2 GET https://localhost:5026/Account/Login?ReturnUrl=%2Fjquery.validate.unobtrusive.min.js - null null
+2025-11-23 04:35:24.062 +04:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /Account/Login
+Accept: */*
+Host: localhost:5026
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 OPR/123.0.0.0 (Edition std-2)
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Cookie: [Redacted]
+Referer: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-fetch-site: [Redacted]
+sec-fetch-mode: [Redacted]
+sec-fetch-dest: [Redacted]
+priority: [Redacted]
+2025-11-23 04:35:24.064 +04:00 [INF] Executing endpoint 'ContractsManager.UI.Controllers.AccountController.Login (ContractsManager.UI)'
+2025-11-23 04:35:24.067 +04:00 [INF] Route matched with {action = "Login", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContractsManager.UI.Controllers.AccountController (ContractsManager.UI).
+2025-11-23 04:35:24.070 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync before method
+2025-11-23 04:35:24.071 +04:00 [INF] ResponseHeaderActionFilter.OnActionExecutionAsync after method
+2025-11-23 04:35:24.073 +04:00 [INF] Executing ViewResult, running view Login.
+2025-11-23 04:35:24.080 +04:00 [INF] Executed ViewResult - view Login executed in 6.8231ms.
+2025-11-23 04:35:24.083 +04:00 [INF] Executed action ContractsManager.UI.Controllers.AccountController.Login (ContractsManager.UI) in 13.4949ms
+2025-11-23 04:35:24.085 +04:00 [INF] Executed endpoint 'ContractsManager.UI.Controllers.AccountController.Login (ContractsManager.UI)'
+2025-11-23 04:35:24.087 +04:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Sun, 23 Nov 2025 00:35:23 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+My-Key-Global: [Redacted]
+2025-11-23 04:35:24.088 +04:00 [INF] HTTP GET /Account/Login responded 200 in 25.4694 ms
+2025-11-23 04:35:24.090 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/Account/Login?ReturnUrl=%2Fjquery.validate.unobtrusive.min.js - 200 null text/html; charset=utf-8 34.7941ms
+2025-11-23 04:35:39.663 +04:00 [INF] Request starting HTTP/2 GET https://localhost:5026/Account/IsEmailAlreadyRegistered?Email=will%40example.com - null null
+2025-11-23 04:35:39.672 +04:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /Account/IsEmailAlreadyRegistered
+Accept: application/json, text/javascript, */*; q=0.01
+Host: localhost:5026
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 OPR/123.0.0.0 (Edition std-2)
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+Cookie: [Redacted]
+Referer: [Redacted]
+sec-ch-ua-platform: [Redacted]
+X-Requested-With: XMLHttpRequest
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-fetch-site: [Redacted]
+sec-fetch-mode: [Redacted]
+sec-fetch-dest: [Redacted]
+priority: [Redacted]
+2025-11-23 04:35:39.678 +04:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-11-23 04:35:39.683 +04:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2025-11-23 04:35:39.686 +04:00 [INF] Response:
+StatusCode: 401
+Location: https://localhost:5026/Account/Login?ReturnUrl=%2FAccount%2FIsEmailAlreadyRegistered%3FEmail%3Dwill%2540example.com
+2025-11-23 04:35:39.694 +04:00 [INF] HTTP GET /Account/IsEmailAlreadyRegistered responded 401 in 24.0539 ms
+2025-11-23 04:35:39.709 +04:00 [INF] Request finished HTTP/2 GET https://localhost:5026/Account/IsEmailAlreadyRegistered?Email=will%40example.com - 401 0 null 47.0821ms

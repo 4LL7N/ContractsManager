@@ -1,0 +1,2 @@
+2025-11-23 04:28:28.390 +04:00 [INF] User profile is available. Using 'C:\Users\nika3\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-23 04:28:28.590 +04:00 [INF] Now listening on: https://localhost:5026

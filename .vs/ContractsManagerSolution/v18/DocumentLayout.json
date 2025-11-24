@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nika3\\OneDrive\\Desktop\\challenges\\c#\\learning\\asp.net_start\\ContractsManagerSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4353C9ED-9AB3-4C2D-8834-FB072D7ADE94}|ContractsManager.UI\\ContractsManager.UI.csproj|c:\\users\\nika3\\onedrive\\desktop\\challenges\\c#\\learning\\asp.net_start\\contractsmanagersolution\\contractsmanager.ui\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4353C9ED-9AB3-4C2D-8834-FB072D7ADE94}|ContractsManager.UI\\ContractsManager.UI.csproj|solutionrelative:contractsmanager.ui\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4353C9ED-9AB3-4C2D-8834-FB072D7ADE94}|ContractsManager.UI\\ContractsManager.UI.csproj|c:\\users\\nika3\\onedrive\\desktop\\challenges\\c#\\learning\\asp.net_start\\contractsmanagersolution\\contractsmanager.ui\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4353C9ED-9AB3-4C2D-8834-FB072D7ADE94}|ContractsManager.UI\\ContractsManager.UI.csproj|solutionrelative:contractsmanager.ui\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4476CF9-3BF7-4A41-B409-6F0F58F5C36A}|ContactsManager.Core\\ContactsManager.Core.csproj|c:\\users\\nika3\\onedrive\\desktop\\challenges\\c#\\learning\\asp.net_start\\contractsmanagersolution\\contactsmanager.core\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4476CF9-3BF7-4A41-B409-6F0F58F5C36A}|ContactsManager.Core\\ContactsManager.Core.csproj|solutionrelative:contactsmanager.core\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4353C9ED-9AB3-4C2D-8834-FB072D7ADE94}|ContractsManager.UI\\ContractsManager.UI.csproj|c:\\users\\nika3\\onedrive\\desktop\\challenges\\c#\\learning\\asp.net_start\\contractsmanagersolution\\contractsmanager.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4353C9ED-9AB3-4C2D-8834-FB072D7ADE94}|ContractsManager.UI\\ContractsManager.UI.csproj|solutionrelative:contractsmanager.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4353C9ED-9AB3-4C2D-8834-FB072D7ADE94}|ContractsManager.UI\\ContractsManager.UI.csproj|c:\\users\\nika3\\onedrive\\desktop\\challenges\\c#\\learning\\asp.net_start\\contractsmanagersolution\\contractsmanager.ui\\startupextension\\configureservicesextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4353C9ED-9AB3-4C2D-8834-FB072D7ADE94}|ContractsManager.UI\\ContractsManager.UI.csproj|solutionrelative:contractsmanager.ui\\startupextension\\configureservicesextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ConfigureServicesExtension.cs",
+              "DocumentMoniker": "C:\\Users\\nika3\\OneDrive\\Desktop\\challenges\\c#\\learning\\asp.net_start\\ContractsManagerSolution\\ContractsManager.UI\\StartupExtension\\ConfigureServicesExtension.cs",
+              "RelativeDocumentMoniker": "ContractsManager.UI\\StartupExtension\\ConfigureServicesExtension.cs",
+              "ToolTip": "C:\\Users\\nika3\\OneDrive\\Desktop\\challenges\\c#\\learning\\asp.net_start\\ContractsManagerSolution\\ContractsManager.UI\\StartupExtension\\ConfigureServicesExtension.cs",
+              "RelativeToolTip": "ContractsManager.UI\\StartupExtension\\ConfigureServicesExtension.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAQwCgAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T00:52:19.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nika3\\OneDrive\\Desktop\\challenges\\c#\\learning\\asp.net_start\\ContractsManagerSolution\\ContractsManager.UI\\Program.cs",
+              "RelativeDocumentMoniker": "ContractsManager.UI\\Program.cs",
+              "ToolTip": "C:\\Users\\nika3\\OneDrive\\Desktop\\challenges\\c#\\learning\\asp.net_start\\ContractsManagerSolution\\ContractsManager.UI\\Program.cs",
+              "RelativeToolTip": "ContractsManager.UI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAArwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T00:26:52.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegisterDTO.cs",
+              "DocumentMoniker": "C:\\Users\\nika3\\OneDrive\\Desktop\\challenges\\c#\\learning\\asp.net_start\\ContractsManagerSolution\\ContactsManager.Core\\DTO\\RegisterDTO.cs",
+              "RelativeDocumentMoniker": "ContactsManager.Core\\DTO\\RegisterDTO.cs",
+              "ToolTip": "C:\\Users\\nika3\\OneDrive\\Desktop\\challenges\\c#\\learning\\asp.net_start\\ContractsManagerSolution\\ContactsManager.Core\\DTO\\RegisterDTO.cs",
+              "RelativeToolTip": "ContactsManager.Core\\DTO\\RegisterDTO.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAcwCAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T00:24:11.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\nika3\\OneDrive\\Desktop\\challenges\\c#\\learning\\asp.net_start\\ContractsManagerSolution\\ContractsManager.UI\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "ContractsManager.UI\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\nika3\\OneDrive\\Desktop\\challenges\\c#\\learning\\asp.net_start\\ContractsManagerSolution\\ContractsManager.UI\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "ContractsManager.UI\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAEIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T21:22:01.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\nika3\\OneDrive\\Desktop\\challenges\\c#\\learning\\asp.net_start\\ContractsManagerSolution\\ContractsManager.UI\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "ContractsManager.UI\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\nika3\\OneDrive\\Desktop\\challenges\\c#\\learning\\asp.net_start\\ContractsManagerSolution\\ContractsManager.UI\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "ContractsManager.UI\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T01:33:59.51Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

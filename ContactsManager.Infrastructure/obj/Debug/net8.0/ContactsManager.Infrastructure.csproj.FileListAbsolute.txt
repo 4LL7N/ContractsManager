@@ -1,0 +1,15 @@
+C:\Users\nika3\OneDrive\Desktop\challenges\c#\learning\asp.net_start\ContractsManagerSolution\ContactsManager.Infrastructure\bin\Debug\net8.0\ContactsManager.Infrastructure.deps.json
+C:\Users\nika3\OneDrive\Desktop\challenges\c#\learning\asp.net_start\ContractsManagerSolution\ContactsManager.Infrastructure\bin\Debug\net8.0\ContactsManager.Infrastructure.dll
+C:\Users\nika3\OneDrive\Desktop\challenges\c#\learning\asp.net_start\ContractsManagerSolution\ContactsManager.Infrastructure\bin\Debug\net8.0\ContactsManager.Infrastructure.pdb
+C:\Users\nika3\OneDrive\Desktop\challenges\c#\learning\asp.net_start\ContractsManagerSolution\ContactsManager.Infrastructure\bin\Debug\net8.0\ContactsManager.Core.dll
+C:\Users\nika3\OneDrive\Desktop\challenges\c#\learning\asp.net_start\ContractsManagerSolution\ContactsManager.Infrastructure\bin\Debug\net8.0\ContactsManager.Core.pdb
+C:\Users\nika3\OneDrive\Desktop\challenges\c#\learning\asp.net_start\ContractsManagerSolution\ContactsManager.Infrastructure\obj\Debug\net8.0\ContactsManager.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\nika3\OneDrive\Desktop\challenges\c#\learning\asp.net_start\ContractsManagerSolution\ContactsManager.Infrastructure\obj\Debug\net8.0\ContactsManager.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nika3\OneDrive\Desktop\challenges\c#\learning\asp.net_start\ContractsManagerSolution\ContactsManager.Infrastructure\obj\Debug\net8.0\ContactsManager.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\nika3\OneDrive\Desktop\challenges\c#\learning\asp.net_start\ContractsManagerSolution\ContactsManager.Infrastructure\obj\Debug\net8.0\ContactsManager.Infrastructure.AssemblyInfo.cs
+C:\Users\nika3\OneDrive\Desktop\challenges\c#\learning\asp.net_start\ContractsManagerSolution\ContactsManager.Infrastructure\obj\Debug\net8.0\ContactsManager.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\nika3\OneDrive\Desktop\challenges\c#\learning\asp.net_start\ContractsManagerSolution\ContactsManager.Infrastructure\obj\Debug\net8.0\Contacts.2BC572B3.Up2Date
+C:\Users\nika3\OneDrive\Desktop\challenges\c#\learning\asp.net_start\ContractsManagerSolution\ContactsManager.Infrastructure\obj\Debug\net8.0\ContactsManager.Infrastructure.dll
+C:\Users\nika3\OneDrive\Desktop\challenges\c#\learning\asp.net_start\ContractsManagerSolution\ContactsManager.Infrastructure\obj\Debug\net8.0\refint\ContactsManager.Infrastructure.dll
+C:\Users\nika3\OneDrive\Desktop\challenges\c#\learning\asp.net_start\ContractsManagerSolution\ContactsManager.Infrastructure\obj\Debug\net8.0\ContactsManager.Infrastructure.pdb
+C:\Users\nika3\OneDrive\Desktop\challenges\c#\learning\asp.net_start\ContractsManagerSolution\ContactsManager.Infrastructure\obj\Debug\net8.0\ref\ContactsManager.Infrastructure.dll
